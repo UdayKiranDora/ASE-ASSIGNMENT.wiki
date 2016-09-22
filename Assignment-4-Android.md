@@ -1,5 +1,5 @@
 # Android program
-### ->Create an Android App that uses any API of choice from the following page
+### ->Create an Android App that uses any API of choice 
 ### ->The app must have a login page and on successful login it must take the user to the web service interaction page.
 ## This is the Icon for application
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%204/documentation/ic_launcher.png?raw=true)
