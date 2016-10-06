@@ -45,16 +45,20 @@ The youtube API is used to show the live feed from the International Space Stati
 3 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%206/Documentation/Screenshot_20161005-232953.png?raw=true)
 4 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%206/Documentation/Screenshot_20161005-232957.png?raw=true)
 5 
-6 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%206/Documentation/Screenshot_20161005-233026.png?raw=true)
+6 
+![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%206/Documentation/Screenshot_20161005-233425.png?raw=true)
+
 7 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%206/Documentation/Screenshot_20161005-233005.png?raw=true)
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%206/Documentation/Screenshot_20161005-233021.png?raw=true)
-8 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%206/Documentation/Screenshot_20161005-233055.png?raw=true)
+8 
+![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%206/Documentation/Screenshot_20161005-233026.png?raw=true)
+![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%206/Documentation/Screenshot_20161005-233055.png?raw=true)
+
 
 9 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%206/Documentation/Screenshot_20161005-233100.png?raw=true)
 10 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%206/Documentation/Screenshot_20161005-233113.png?raw=true)
 11 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%206/Documentation/Screenshot_20161005-233130.png?raw=true)
-12 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%206/Documentation/Screenshot_20161005-233425.png?raw=true)
-
+12 
 13 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%206/Documentation/Screenshot_20161005-233430.png?raw=true)
 
 14 
