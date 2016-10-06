@@ -1,8 +1,9 @@
 **ASE Projects List**
-* [Assignemnt 1](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/wiki/Assignment-1-BurnDowns)
-* [Assignemnt 2](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/wiki/Assignment-2-GoogleMaps-&-Weather)
-* [Assignemnt 3](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/wiki/Assignment-3-Mashup)
-* [Assignemnt 4](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/wiki/Assignment-4-Android)
-* [Assignemnt 5](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/wiki/Assignment-5-Ionic-1)
+* [Assignment 1](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/wiki/Assignment-1-BurnDowns)
+* [Assignment 2](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/wiki/Assignment-2-GoogleMaps-&-Weather)
+* [Assignment 3](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/wiki/Assignment-3-Mashup)
+* [Assignment 4](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/wiki/Assignment-4-Android)
+* [Assignment 5](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/wiki/Assignment-5-Ionic-1)
+* [Assignment 6](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/wiki/Assignment-6)
 
 
