@@ -38,6 +38,10 @@ The youtube API is used to show the live feed from the International Space Stati
 
 ## Screenshots
 # wireframes
+![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%206/Documentation/Screenshot_20161005-232741.png?raw=true)
+![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%206/Documentation/Screenshot_20161005-232905.png?raw=true)
+![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%206/Documentation/Screenshot_20161005-232957.png?raw=true)
+
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%206/Documentation/Screenshot_20161005-233021.png?raw=true)
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%206/Documentation/Screenshot_20161005-233026.png?raw=true)
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%206/Documentation/Screenshot_20161005-233055.png?raw=true)
@@ -48,9 +52,8 @@ The youtube API is used to show the live feed from the International Space Stati
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%206/Documentation/Screenshot_20161005-233425.png?raw=true)
 # android
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%206/Documentation/Screenshot_20161005-233430.png?raw=true)
-![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%206/Documentation/Screenshot_20161005-232741.png?raw=true)
-![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%206/Documentation/Screenshot_20161005-232905.png?raw=true)
+
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%206/Documentation/Screenshot_20161005-232953.png?raw=true)
 # unit testing
-![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%206/Documentation/Screenshot_20161005-232957.png?raw=true)
+
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%206/Documentation/Screenshot_20161005-233005.png?raw=true)
