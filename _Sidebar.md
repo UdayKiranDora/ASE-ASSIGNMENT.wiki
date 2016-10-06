@@ -4,6 +4,6 @@
 * [Assignment 3](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/wiki/Assignment-3-Mashup)
 * [Assignment 4](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/wiki/Assignment-4-Android)
 * [Assignment 5](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/wiki/Assignment-5-Ionic-1)
-* [Assignment 6](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/wiki/Assignment-6)
+* [Assignment 6](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/wiki/Assignment-6-Android-II)
 
 
