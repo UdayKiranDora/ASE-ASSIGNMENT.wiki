@@ -40,7 +40,9 @@ The youtube API is used to show the live feed from the International Space Stati
 # wireframes
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%206/Documentation/Screenshot_20161005-232741.png?raw=true)
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%206/Documentation/Screenshot_20161005-232905.png?raw=true)
+![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%206/Documentation/Screenshot_20161005-232953.png?raw=true)
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%206/Documentation/Screenshot_20161005-232957.png?raw=true)
+![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%206/Documentation/Screenshot_20161005-232953.png?raw=true)
 
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%206/Documentation/Screenshot_20161005-233021.png?raw=true)
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%206/Documentation/Screenshot_20161005-233026.png?raw=true)
