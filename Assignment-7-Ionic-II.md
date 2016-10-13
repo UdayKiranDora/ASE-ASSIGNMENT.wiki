@@ -8,7 +8,8 @@ Extend your application created in Lab tutorial 5 with the following:
 * Deploy your application to your android device
 
 
-# Ionic Application - Maps the International Space Station with coordinates.(Uses Location Plugin to plot the Locus of coordinates from user) 
+# Ionic Application - Maps the International Space Station with coordinates.
+(Uses Location Plugin to plot the Locus of coordinates from user) 
 
 ## Description
 The Application is a combination of 5 pages namely 
