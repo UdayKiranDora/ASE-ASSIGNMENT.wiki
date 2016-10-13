@@ -75,7 +75,7 @@ The mapping page maps the current location of International Space Station on a g
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%207/Documentation/19.png?raw=true)
 # Testing Using Yslow
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%207/Documentation/t1.PNG?raw=true)
-![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%207/Documentation/t1.png?raw=true)
+![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%207/Documentation/t2.PNG?raw=true)
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%207/Documentation/t2.png?raw=true)
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%207/Documentation/t3.png?raw=true)
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%207/Documentation/t4.png?raw=true)
