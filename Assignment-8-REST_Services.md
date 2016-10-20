@@ -20,25 +20,30 @@ There are two sides in this project
 ## The Application is made up of 1 page and 2 frames
 The two frames are: 
 * Kilometers to Miles
-  This page converts Kilometers into Miles
+  This RESTservice converts Kilometers into Miles
 * Calculating Cost of Travel
+  This REST service calculates the cost of the travel.
+  It takes in 3 inputs
+  * The miles converted by the previous frame
+  * The cost of fuel per gallon
+  * The mileage of the vehicle being used
+  Its output is the cost of the fuel for travel
 
-  
+## The 
 
 
-
-## Screenshots
-# Front End Application
+# Screenshots
+## Front End Application
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%208/Documentation/2.PNG?raw=true)
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%208/Documentation/1.PNG?raw=true)
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%208/Documentation/3.PNG?raw=true)
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%208/Documentation/4.PNG?raw=true)
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%208/Documentation/5.PNG?raw=true)
-# Json Data On Server Side 
+## Json Data On Server Side 
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%208/Documentation/6.PNG?raw=true)
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%208/Documentation/7.PNG?raw=true)
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%208/Documentation/8.PNG?raw=true)
-# JUnit Test Cases
+## JUnit Test Cases
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%208/Documentation/10.PNG?raw=true)
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%208/Documentation/11.PNG?raw=true)
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%208/Documentation/13.PNG?raw=true)
