@@ -29,8 +29,14 @@ The two frames are:
   * The mileage of the vehicle being used
   Its output is the cost of the fuel for travel
 
-## The 
-
+## Softwares Used 
+*  Eclipse IDE is used fro server side programming
+*  Apache Tomcat is used for the server hosting
+*  WebStorm is used for Client-side HTML programming
+*  Brackets is used for Intermediate result generation
+# Project
+  The Output requires the Cross-Origin Resource Sharing to be Enabled
+  The Junit test is embedded in Ecplise IDE
 
 # Screenshots
 ## Front End Application
