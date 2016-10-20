@@ -2,14 +2,10 @@
 ### Class Id:48
 # Assignment 7
 ## Question:
-Extend your application created in Lab tutorial 5 with the following:
-* Use at least one cordova plugin related to your project
-* Use Yslow to analyse the performance of all your htmls
-* Deploy your application to your android device
+1. Implement a web server proxy (related to your own project) to integrate data from at least
+two Rest services.
+2. Write at least two suitable Junit Test cases for the classes created.
 
-
-# Ionic Application - Maps the International Space Station with coordinates.
-(Uses Location Plugin to plot the Locus of coordinates from user) 
 
 ## Description
 The Application is a combination of 5 pages namely 
@@ -53,9 +49,11 @@ The mapping page maps the current location of International Space Station on a g
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%208/Documentation/2.PNG?raw=true)
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%208/Documentation/1.PNG?raw=true)
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%208/Documentation/3.PNG?raw=true)
-![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%208/Documentation/3.PNG?raw=true)
-![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%208/Documentation/3.PNG?raw=true)
-![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%208/Documentation/3.PNG?raw=true)
-![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%208/Documentation/3.PNG?raw=true)
-![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%208/Documentation/3.PNG?raw=true)
-![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%208/Documentation/3.PNG?raw=true)
+![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%208/Documentation/4.PNG?raw=true)
+![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%208/Documentation/5.PNG?raw=true)
+![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%208/Documentation/6.PNG?raw=true)
+![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%208/Documentation/7.PNG?raw=true)
+![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%208/Documentation/8.PNG?raw=true)
+![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%208/Documentation/10.PNG?raw=true)
+![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%208/Documentation/11.PNG?raw=true)
+![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%208/Documentation/13.PNG?raw=true)
