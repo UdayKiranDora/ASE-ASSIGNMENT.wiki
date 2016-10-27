@@ -14,7 +14,8 @@ There are two sides in this project
    The Server side contains three REST services 
    * One is for getting tags from an Image
    * The second is for the classification of the tags returned into categories
-   * The third is for generating a Pie Chart for the classified data
+   * The third is for generating a Pie Chart for the classified data.
+
 2. Client Side
    * The Client Side Contains HTML file for the design and implementation
 
