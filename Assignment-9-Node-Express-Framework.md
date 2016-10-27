@@ -9,7 +9,7 @@
 
 
 ## Description
-There are two sides in this project 
+There are two sides in this project.
 1. Server Side 
    The Server side contains three REST services 
    * One is for getting tags from an Image
