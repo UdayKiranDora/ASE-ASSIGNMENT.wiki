@@ -1,6 +1,6 @@
 ### Name:Uday Kiran Dora
 ### Class Id:48
-# Assignment 7
+# Assignment 8
 ## Question:
 1. Implement a web server proxy (related to your own project) to integrate data from at least
 two Rest services.
