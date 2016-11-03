@@ -45,6 +45,9 @@ The two Pages are:
 * Here user details are entered into the registration page.
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%2010/Documentation/Capture2.PNG?raw=true)
 
+* After successful Registration the page is redirected into home page.
+![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%2010/Documentation/Capture.PNG?raw=true)
+
 * The details entered in the Registration Page are stored in a new document in the database.
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%2010/Documentation/Capture3.PNG?raw=true)
 
