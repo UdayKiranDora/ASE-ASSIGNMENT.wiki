@@ -22,9 +22,9 @@ There are two sides in this project.
 ## The Application is made up of 2 pages
 The two Pages are: 
 * The Login Register Page.
-  In this page the operations of Create and Read of **C**U**R**D are implemented in the form of register and login.
+  In this page, the operations of Create and Read of **C**U**R**D are implemented in the form of register and login.
 * The second is Graph Generation Page.
-  The second page implements Remove and and Update of C**U**R**D** 
+  The second page implements Remove and Update of C**U**R**D** 
 
   
 ## Softwares Used 
@@ -45,13 +45,13 @@ The two Pages are:
 * Here user details are entered into the registration page.
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%2010/Documentation/Capture2.PNG?raw=true)
 
-* After successful Registration the page is redirected into home page.
-![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%2010/Documentation/Capture.PNG?raw=true)
-
 * The details entered in the Registration Page are stored in a new document in the database.
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%2010/Documentation/Capture3.PNG?raw=true)
 
-* Now the details used earlier to registered are used to login.
+* After successful Registration the page is redirected into home page.
+![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%2010/Documentation/Capture.PNG?raw=true)
+
+* Now the details used earlier to registered are used to log in.
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%2010/Documentation/Capture4.PNG?raw=true)
 
 * When the details are entered wrong there is an alert abut failed login.
@@ -72,13 +72,13 @@ The two Pages are:
 * Now we do the same procedure for **updating** the details.
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%2010/Documentation/Capture10.PNG?raw=true)
 
-* The detail update is a success.
+* The detailed update is a success.
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%2010/Documentation/Capture11.PNG?raw=true)
 
 * This is the page when the deploying process in the AWS is still on-going.
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%2010/Documentation/capture12.png?raw=true)
 
-* This screenshot shows that the deployement is a success and the application is healthy and running.
+* This screenshot shows that the deployment is a success and the application is healthy and running.
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%2010/Documentation/capture13.png?raw=true)
 
 # The Link of AWS rest Service
