@@ -31,6 +31,7 @@ The two Pages are:
 *  Eclipse IDE is used fro server side programming
 *  Apache Tomcat is used for the server hosting
 *  WebStorm is used for Client-side HTML programming
+*  The REST application is deployed in AWS-Amazon Web Services
 
 
 ## Screenshots
