@@ -8,6 +8,8 @@
 * [Assignment 7](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/wiki/Assignment-7-Ionic-II)
 * [Assignment 8](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/wiki/Assignment-8-REST_Services)
 * [Assignment 9](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/wiki/Assignment-9-Node-Express-Framework)
+* [Assignment 10](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/wiki/Amazon-10-MongoDB-Rest-and-Amazon-Web-Services)
+
 
 
 
