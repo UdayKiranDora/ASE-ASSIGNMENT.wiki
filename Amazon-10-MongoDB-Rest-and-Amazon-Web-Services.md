@@ -11,7 +11,7 @@
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%2010/Documentation/Capture9.PNG?raw=true)
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%2010/Documentation/Capture10.PNG?raw=true)
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%2010/Documentation/Capture11.PNG?raw=true)
-![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%2010/Documentation/Capture12.png?raw=true)
-![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%2010/Documentation/Capture13.png?raw=true)
+![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%2010/Documentation/Capture12.PNG?raw=true)
+![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%2010/Documentation/Capture13.PNG?raw=true)
 
 [AWS](http://aselab10.aedcb6btx7.us-west-2.elasticbeanstalk.com/restService/user) http://aselab10.aedcb6btx7.us-west-2.elasticbeanstalk.com/restService/user
