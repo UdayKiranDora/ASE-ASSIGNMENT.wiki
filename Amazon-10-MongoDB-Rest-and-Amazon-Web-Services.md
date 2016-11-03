@@ -24,7 +24,7 @@ The two Pages are:
 * The Login Register Page.
   In this page the operations of Create and Read of **C**U**R**D are implemented in the form of register and login.
 * The second is Graph Generation Page.
-  The second page implements Remove and and Update
+  The second page implements Remove and and Update of C**U**R**D** 
 
   
 ## Softwares Used 
