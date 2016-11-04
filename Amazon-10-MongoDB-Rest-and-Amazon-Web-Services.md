@@ -22,9 +22,9 @@ There are two sides in this project.
 ## The Application is made up of 2 pages
 The two Pages are: 
 * The Login Register Page.
-  In this page, the operations of Create and Read of **C**U**R**D are implemented in the form of register and login.
+  In this page, the operations of Create and Read of **CR**UD are implemented in the form of register and login.
 * The second is Graph Generation Page.
-  The second page implements Remove and Update of C**U**R**D** 
+  The second page implements Remove and Update of CR**UD** 
 
   
 ## Softwares Used 
