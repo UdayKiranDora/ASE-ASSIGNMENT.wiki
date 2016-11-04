@@ -24,7 +24,7 @@ The two Pages are:
 * The Login Register Page.
   In this page, the operations of Create and Read of **CR**UD are implemented in the form of register and login.
 * The second is Graph Generation Page.
-  The second page implements Remove and Update of CR**UD** 
+  The second page implements Update and Delete of CR**UD** 
 
   
 ## Softwares Used 
