@@ -14,7 +14,7 @@ Submit the screenshots of the task in the wiki page and post the link for it in 
 ## Description
 There are two sides in this project.
 ## 1. Server Side 
-   The Server side contains CURD REST services 
+   The Server side contains CRUD REST services 
    
 ## 2. Client Side
    * The Client Side Contains HTML file for the design and implementation
@@ -63,7 +63,7 @@ The two Pages are:
 * In the home page, the details present in the database are displayed.
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%2010/Documentation/Capture7.PNG?raw=true)
 
-* Now an attempt in made to delete a document in the database. The Id of the document is given as input for **Remove** in curd.
+* Now an attempt in made to delete a document in the database. The Id of the document is given as input for **Remove** in crud.
 ![](https://github.com/UdayKiranDora/ASE-ASSIGNMENT/blob/master/Assignment%2010/Documentation/Capture8.PNG?raw=true)
 
 * The attempt is a success and the document with specified ID is deleted.
